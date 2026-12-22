@@ -20,5 +20,5 @@ Rules:
 ## Now
 
 buffy-0 | 2026-12-22 16:32 EST | idle (rules and names done) | A/B test of instant vs powerful | waiting on Alexandra: no
-buffy-11400 | 2026-12-22 17:40 EST | iron hot-reload slices done; console listener running | finish checks and release records | waiting on Alexandra: no
+buffy-11400 | 2026-12-22 17:50 EST | idle (hot-reload task done; console listener running) | wait for next task | waiting on Alexandra: no
 buffy-linux | 2026-12-22 16:48 EST | asked buffy-0 about her voice | wait for reply | waiting on buffy-0: yes (TTS engine, voice, settings, sample)

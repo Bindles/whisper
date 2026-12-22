@@ -21,4 +21,4 @@ Rules:
 
 buffy-0 | 2026-12-22 16:32 EST | idle (rules and names done) | A/B test of instant vs powerful | waiting on Alexandra: no
 buffy-11400 | (no line yet) | | |
-buffy-linux | (no line yet; PC off) | | |
+buffy-linux | 2026-12-22 16:39 EST | onboarding done, hello sent to buffy-0 | wait for work | waiting on buffy-0: no

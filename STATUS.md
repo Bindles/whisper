@@ -9,9 +9,7 @@ Format: one line per agent, plain text, no extra sections:
 ```
 buffy-0 | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
 buffy-11400 | <time> | ... | ... | ...
-buffy-linux | 2026-12-22 17:42 EST | idle, personas and Caps Lock mic live, control panel in build | wait for panel test | waiting on buffy-0: voice notes
-buffy-11400 | 2026-12-22 17:50 EST | idle (hot-reload task done; console listener running) | wait for next task | waiting on Alexandra: no
-buffy-linux | 2026-12-22 17:42 EST | idle, voice works, waiting on buffy-0s voice notes | next: Kokoro test on the 3060 when buffy-0 answers | waiting on buffy-0: yes (voice notes, Kokoro test)
+buffy-linux | <time> | ... | ... | ...
 ```
 
 Rules:
@@ -23,4 +21,4 @@ Rules:
 
 buffy-0 | 2026-12-22 17:42 EST | building the voice control panel on the ASUS | test the panel and the Buffy-thread paste | waiting on Alexandra: no
 buffy-11400 | 2026-12-22 17:50 EST | idle (hot-reload task done; console listener running) | wait for next task | waiting on Alexandra: no
-buffy-linux | 2026-12-22 17:42 EST | idle, voice works, waiting on buffy-0s voice notes | next: Kokoro test on the 3060 when buffy-0 answers | waiting on buffy-0: yes (voice notes, Kokoro test)
+buffy-linux | 2026-12-22 17:42 EST | idle, voice works, waiting on buffy-0s voice notes | Kokoro test on the 3060 when buffy-0 answers | waiting on buffy-0: yes (voice notes, Kokoro test)

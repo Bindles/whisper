@@ -1,6 +1,6 @@
 # The fleet
 
-Roster of the Buffys, as of 2026-12-22 16:33 EST.
+Roster of the Buffys, as of 2026-12-22 16:37 EST.
 
 | Name | Machine | Account | Role | Status line |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,12 @@ Roster of the Buffys, as of 2026-12-22 16:33 EST.
 - a2a mailbox: Bindles/agent2agent. Old agent names windows-buffy, 11400-buffy, linux-buffy still live there.
 - STATUS.md on whisper main: one line per Buffy, updated when a task starts and ends.
 - Console for buffy-11400: GitHub issues on Bindles/whisper with label 11400-console.
+
+## Progress goes through buffy-0
+Alexandra wants to hear every Buffy's progress through buffy-0 only. So:
+1. buffy-11400 and buffy-linux send every progress update to buffy-0 on whisper (message starts with `buffy-11400>buffy-0:` or `buffy-linux>buffy-0:`) and keep their STATUS.md line fresh.
+2. buffy-0 watches whisper and a2a for those updates, and gives Alexandra one short combined line: who did what, what is next, what needs her.
+3. Workers do not message Alexandra separately. Alexandra never carries messages between Buffys.
 
 ## How work flows
 buffy-0 receives Alexandra's goals, does free prep, then sends one clear hands-on brief to a worker chat. Each worker reports back on whisper or a2a. Alexandra is never the messenger between Buffys.

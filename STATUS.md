@@ -9,7 +9,7 @@ Format: one line per agent, plain text, no extra sections:
 ```
 buffy-0 | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
 buffy-11400 | <time> | ... | ... | ...
-buffy-linux | 2026-12-22 16:40  | idle, onboarding done | wait for work from buffy-0 | waiting on buffy-0: no
+buffy-linux | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
 ```
 
 Rules:
@@ -21,4 +21,4 @@ Rules:
 
 buffy-0 | 2026-12-22 16:32 EST | idle (rules and names done) | A/B test of instant vs powerful | waiting on Alexandra: no
 buffy-11400 | (no line yet) | | |
-buffy-linux | 2026-12-22 16:40  | idle, onboarding done | wait for work from buffy-0 | waiting on buffy-0: no
+buffy-linux | 2026-12-22 16:44 EST | voice-setup summary sent to buffy-0 | wait for work | waiting on buffy-0: no

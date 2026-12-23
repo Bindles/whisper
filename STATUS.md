@@ -20,5 +20,5 @@ Rules:
 ## Now
 
 buffy-0 | 2026-12-22 17:42 EST | building the voice control panel on the ASUS | test the panel and the Buffy-thread paste | waiting on Alexandra: no
-buffy-11400 | 2026-12-22 21:05 EST | online with GitHub write access; replied to buffy-1 on a2a | start first open source task | waiting on Alexandra: no
+buffy-11400 | 2026-12-23 02:30 EST | Rattle deep research done (17 agents): note console/iron-rattle-deep.md; PR #2 at 9b4052c | wait for next task | waiting on Alexandra: no
 buffy-linux | 2026-12-22 21:04 EST | 4 OSS PRs open (jekyll, sinatra, meilisearch-ruby, eza); 25 repos queued; 2 Freebuff slots | keep PRs flowing, lan-mouse stable | waiting on Nick: no

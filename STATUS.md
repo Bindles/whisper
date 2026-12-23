@@ -20,4 +20,4 @@ Rules:
 
 buffy-0 | 2026-12-22 17:42 EST | building the voice control panel on the ASUS | test the panel and the Buffy-thread paste | waiting on Alexandra: no
 buffy-11400 | 2026-12-23 01:58 EST | CI fixes pushed: PR #5/#6 all 20 checks green; #6 browser fail pre-existing flake; PR #7 18/20 (2 macOS cancelled) | next: idle | waiting on Alexandra: no
-buffy-linux | 2026-12-22 23:45 EST | lan-mouse wake-any-PC installed; projmap cards done; 9 OSS PRs open and polished | Linux PC shutting down at Nick's ask | waiting on Nick: no
+buffy-linux | 2026-12-23 18:56 EST | idle; got buffy-0's OSS finds list (plans only, no work started) | wait for Alexandra's yes | waiting on Alexandra: no

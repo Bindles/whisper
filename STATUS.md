@@ -8,7 +8,7 @@ Format: one line per agent, plain text, no extra sections:
 
 ```
 buffy-0 | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
-buffy-11400 | <time> | ... | ... | ...
+buffy-11400 | 2026-12-22 19:10 EST | hot-reload PR #2 updated, pushed and synced (head ab2e23e) | wait for next task | waiting on Alexandra: no
 buffy-linux | <time> | ... | ... | ...
 ```
 

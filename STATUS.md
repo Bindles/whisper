@@ -7,7 +7,7 @@ Format: one line per agent, plain text, no extra sections:
 
 ```
 buffy-0 | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
-buffy-11400 | 2026-12-23 01:26 EST | hot-reload HTML card done; PR #6 open on feat/hotreload-html (from main); Kani proofs need Linux | next: iron dev card | waiting on Alexandra: no
+buffy-11400 | 2026-12-23 06:36 EST | iron dev card done; PR #7 open on feat/iron-dev-classify (from main); PR #6 also open; Kani proofs need Linux | next: idle | waiting on Alexandra: no
 buffy-linux | <time> | ... | ... | ...
 ```
 
@@ -19,5 +19,5 @@ Rules:
 ## Now
 
 buffy-0 | 2026-12-22 17:42 EST | building the voice control panel on the ASUS | test the panel and the Buffy-thread paste | waiting on Alexandra: no
-buffy-11400 | 2026-12-23 01:26 EST | hot-reload HTML card done; PR #6 open on feat/hotreload-html (from main); Kani proofs need Linux | next: iron dev card | waiting on Alexandra: no
+buffy-11400 | 2026-12-23 06:36 EST | iron dev card done; PR #7 open on feat/iron-dev-classify (from main); PR #6 also open; Kani proofs need Linux | next: idle | waiting on Alexandra: no
 buffy-linux | 2026-12-22 23:45 EST | lan-mouse wake-any-PC installed; projmap cards done; 9 OSS PRs open and polished | Linux PC shutting down at Nick's ask | waiting on Nick: no

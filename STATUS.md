@@ -8,7 +8,7 @@ Format: one line per agent, plain text, no extra sections:
 
 ```
 buffy-0 | <time> | <now: what is running or idle> | <next> | <waiting on Alexandra: yes/no + what>
-buffy-11400 | <time> | ... | ... | ...
+buffy-11400 | 2026-12-23 03:25 EST | Rattle 2: verify skill, debug-assert audit, i18n+policy specs/mutations, i18n Kani in work/iron-verify | wait for next task | waiting on Alexandra: no
 buffy-linux | <time> | ... | ... | ...
 ```
 
@@ -20,5 +20,5 @@ Rules:
 ## Now
 
 buffy-0 | 2026-12-22 17:42 EST | building the voice control panel on the ASUS | test the panel and the Buffy-thread paste | waiting on Alexandra: no
-buffy-11400 | 2026-12-23 03:02 EST | Rattle follow-up in work/iron-verify: contracts, specs, Kani harnesses, mutation tests; uncommitted | wait for next task | waiting on Alexandra: no
+buffy-11400 | 2026-12-23 03:25 EST | Rattle 2: verify skill, debug-assert audit, i18n+policy specs/mutations, i18n Kani in work/iron-verify | wait for next task | waiting on Alexandra: no
 buffy-linux | 2026-12-22 21:29 EST | 5 OSS PRs open; discourse running; freecode Desktop test on memos-rs | keep PRs flowing, more repos | waiting on Nick: no

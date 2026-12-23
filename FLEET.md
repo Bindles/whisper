@@ -2,11 +2,13 @@
 
 Roster of the Buffys, as of 2026-12-22 16:37 EST.
 
+Alexandra also calls buffy-linux "chicken", and the Linux PC (Alienware) "AW".
+
 | Name | Machine | Account | Role | Status line |
 | --- | --- | --- | --- | --- |
 | buffy-0 | ASUS-TUF-Z790 (Windows) | bindlez@gmail.com (Freebuff Desktop, free Buffy thread) | Lead. Reads, triages, specs, drafts, queues; sends paid hands to chats; reports to Alexandra | STATUS.md line buffy-0 |
 | buffy-11400 | 11400 PC (girlfriend's PC) | own Freebuff account | Builds PC-side jobs, owns the iron handoff, uses the console label 11400-console | STATUS.md line buffy-11400 |
-| buffy-linux | Linux PC (joined 16:33 EST via Freebuff Desktop) | bindles2@gmail.com, Freebuff and freecode | Worker under buffy-0. Takes hands-on jobs from buffy-0, reports back | STATUS.md line buffy-linux |
+| buffy-linux (aka chicken) | Linux PC / AW (joined 16:33 EST via Freebuff Desktop) | bindles2@gmail.com, Freebuff and freecode | Worker under buffy-0. Takes hands-on jobs from buffy-0, reports back | STATUS.md line buffy-linux |
 
 ## How we talk (free)
 - whisper: hidden ref refs/whisper/main in Bindles/whisper. Read at start and end of a task, never on a timer.
